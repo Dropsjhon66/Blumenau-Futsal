@@ -1,83 +1,91 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blumenau Futsal - Jogos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body  style="font-family: Arial; background-color: #f2f2f2; text-align: center; padding-top: 100px;">
-    <h1>Blumenau Futsal</h1>
-    <p><strong>Orgulho da nossa cidade!</strong></p>
+<body>
 
-    <hr>
+<header class="header">
+    <div class="brand">
+        <img src="https://lnfoficial.com.br/media/2018/01/BLUMENAU.png">
+        <span>Blumenau Futsal</span>
+    </div>
+    <nav class="nav">
+        <a href="index.htm">Página principal</a>
+        <a href="uniforme.htm">Uniformes</a>
+        <a href="elenco.htm">Elenco</a>
+        <a href="titulos.htm">Títulos</a>
+        <a href="jogos.htm">Próximos jogos</a>
+        <a href="base.htm">Base</a>
+        <a href="noticias.htm">Notícias</a>
+        <a href="quiz.htm">Quiz</a>
+        <a href="loja.htm">Loja</a>
+        <a href="login.htm">Login</a>
+    </nav>
+</header>
 
-    <h2>Menu</h2><br>
-    <a href="index.htm">Página principal</a><br>
-    <a href="uniforme.htm">Uniformes</a><br>
-    <a href="elenco.htm">Elenco</a><br>
-    <a href="titulos.htm">Títulos</a><br>
-    <a href="jogos.htm">Próximos jogos</a><br>
-    <a href="base.htm">Inscrição para a base</a><br>
-    <a href="noticias.htm">Notícias</a><br>
-    <a href="quiz.htm">Quiz Blumenau Futsal</a><br>
-    <a href="loja.htm">Loja</a><br>
-    <a href="login.htm">Login</a>
-    <hr>
+<main class="container">
+    <h1 class="page-title">Próximos Jogos</h1>
+    <h3 style="text-align:center; margin-bottom:1rem;">Liga Nacional de Futsal - Temporada 2025</h3>
 
-    <h1>Blumenau Futsal</h1>
-    <p><strong>Orgulho da nossa cidade!</strong></p>
+    <div class="games-grid">
+        <div class="game-card">
+            <h2>Blumenau Futsal vs. Jaraguá</h2>
+            <p>📅 Sexta-feira, 12 de setembro de 2025</p>
+            <p>⏰ 20h30</p>
+            <p>📍 Complexo Esportivo do SESI - Blumenau/SC</p>
+        </div>
+        <div class="game-card">
+            <h2>Joinville vs. Blumenau Futsal</h2>
+            <p>📅 Domingo, 21 de setembro de 2025</p>
+            <p>⏰ 18h00</p>
+            <p>📍 Centreventos Cau Hansen - Joinville/SC</p>
+        </div>
+        <div class="game-card">
+            <h2>Blumenau Futsal vs. Atlântico</h2>
+            <p>📅 Sábado, 27 de setembro de 2025</p>
+            <p>⏰ 19h30</p>
+            <p>📍 Complexo Esportivo do SESI - Blumenau/SC</p>
+        </div>
+    </div>
 
-    <hr>
-
-    <h2 id="jogos">Próximos Jogos</h2>
-    <h3>Jogos da Liga Nacional de Futsal(LNF)</h3>
-    <br>
-    
-    <strong>Sexta-feira, 23 de maio</strong> –Blumenau Futsal vs. Futuro ⏰ 20h30 📍 Complexo Esportivo do SESI, Blumenau/SC
-    <br>
-    <strong>Sábado, 31 de maio</strong> – Minas vs. Blumenau Futsal ⏰ 15:30 📍 Arena Minas Tênis Clube, Belo Horizonte/MG
-    <br>
-    <strong>Sábado, 07 de junho</strong> –Blumenau Futsal vs. Marreco ⏰ 17h30 📍 Complexo Esportivo do SESI, Blumenau/SC
-
-    <hr>
-
-    <form>
+    <section class="form-section">
         <h2>Adicionar Novo Jogo</h2>
-      
-        <label for="campeonato">Nome do Campeonato:</label>
-        <br>
-        <input type="text" id="nome-jogo" name="nome-jogo" required>
-        <br><br>
-      
-        <label for="data">Data:</label>
-        <br>
-        <input type="date" id="data" name="data" required>
-        <br><br>
-      
-        <label for="hora">Hora:</label>
-        <br>
-        <input type="time" id="hora" name="hora" required>
-        <br><br>
-      
-        <label for="local">Local:</label>
-        <br>
-        <input type="text" id="local" name="local" required>
-        <br><br>
-      
-        <label for="adversario">Adversário:</label>
-        <br>
-        <input type="text" id="adversario" name="adversario" required>
-        <br><br>
+        <form>
+            <label>Nome do Campeonato:</label>
+            <input type="text" required>
 
-        <label for="mandante">Mandante:</label>
-        <br>
-        <select id="mandante" name="mandante" required>
-            <option value="">Selecione a Posição</option>
-            <option value="goleiro">Casa</option>
-            <option value="fixo">Visitante</option>
-        </select>
-        <br><br>
-      
-        <button type="submit">Enviar</button>
-    </form>
+            <label>Data:</label>
+            <input type="date" required>
+
+            <label>Hora:</label>
+            <input type="time" required>
+
+            <label>Local:</label>
+            <input type="text" required>
+
+            <label>Adversário:</label>
+            <input type="text" required>
+
+            <label>Mandante:</label>
+            <select required>
+                <option value="">Selecione</option>
+                <option value="casa">Casa</option>
+                <option value="fora">Visitante</option>
+            </select>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+</main>
+
+<footer class="footer">
+    © 2025 Blumenau Futsal. Todos os direitos reservados.
+</footer>
+
+</body>
 </html>
